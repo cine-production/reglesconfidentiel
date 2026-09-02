@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Politique de confidentialité — ZeventTracker</title>
+<style>
+  :root {
+    --green: #00bd00;
+    --bg: #0b0f0d;
+    --card: #121815;
+    --text: #e8ece9;
+    --muted: #9aa39d;
+    --border: #223027;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+  header {
+    margin-bottom: 40px;
+  }
+  header h1 {
+    font-size: 2rem;
+    margin: 0 0 8px;
+  }
+  header p {
+    color: var(--muted);
+    margin: 0;
+    font-size: 0.95rem;
+  }
+  .badge {
+    display: inline-block;
+    background: rgba(0, 189, 0, 0.12);
+    color: var(--green);
+    border: 1px solid rgba(0, 189, 0, 0.35);
+    border-radius: 999px;
+    padding: 4px 14px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 18px;
+  }
+  section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px 28px;
+    margin-bottom: 20px;
+  }
+  h2 {
+    font-size: 1.15rem;
+    color: var(--green);
+    margin: 0 0 12px;
+  }
+  p, li {
+    font-size: 0.98rem;
+    color: var(--text);
+  }
+  ul {
+    margin: 8px 0 0;
+    padding-left: 20px;
+  }
+  li { margin-bottom: 8px; }
+  li:last-child { margin-bottom: 0; }
+  a { color: var(--green); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .callout {
+    background: rgba(0, 189, 0, 0.06);
+    border-left: 3px solid var(--green);
+    padding: 14px 18px;
+    border-radius: 8px;
+    font-size: 0.92rem;
+    color: var(--muted);
+  }
+  footer {
+    margin-top: 40px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="badge">ZeventTracker</span>
+    <h1>Politique de confidentialité</h1>
+    <p>Dernière mise à jour : 2 septembre 2026</p>
+  </header>
+
+  <section>
+    <h2>En résumé</h2>
+    <p>
+      ZeventTracker ne collecte, ne stocke sur un serveur, et ne vend aucune donnée personnelle
+      vous concernant. L'application ne requiert aucune création de compte. Toutes les
+      préférences (streamers suivis, réglages de son et de vibration) restent stockées
+      localement sur votre appareil.
+    </p>
+  </section>
+
+  <section>
+    <h2>1. Qui édite cette application</h2>
+    <p>
+      ZeventTracker est une application indépendante développée par un particulier, fan du
+      ZEvent, pour permettre de suivre facilement la progression de la cagnotte et des donation
+      goals pendant l'événement.
+    </p>
+    <div class="callout">
+      ZeventTracker n'est affiliée ni au ZEvent officiel, ni à ses organisateurs, ni à l'équipe
+      qui maintient le suivi communautaire des donation goals. Toutes les marques et noms cités
+      appartiennent à leurs propriétaires respectifs.
+    </div>
+  </section>
+
+  <section>
+    <h2>2. Données que nous ne collectons pas</h2>
+    <p>L'application ne collecte, ne transmet et ne stocke sur aucun serveur :</p>
+    <ul>
+      <li>votre nom, adresse e-mail, ou toute autre information d'identification ;</li>
+      <li>votre localisation ;</li>
+      <li>votre historique de navigation ou d'utilisation ;</li>
+      <li>vos contacts, photos, ou tout autre contenu personnel de votre appareil ;</li>
+      <li>aucune donnée à des fins publicitaires ou de profilage.</li>
+    </ul>
+    <p>Aucun compte utilisateur n'est nécessaire pour utiliser l'application.</p>
+  </section>
+
+  <section>
+    <h2>3. Données stockées localement sur votre appareil</h2>
+    <p>Certaines informations sont conservées uniquement sur votre appareil, jamais transmises à un serveur tiers autre que ceux nécessaires au fonctionnement décrit ci-dessous :</p>
+    <ul>
+      <li><strong>Streamers suivis</strong> : la liste des streamers que vous choisissez de suivre, pour l'affichage des notifications et du widget.</li>
+      <li><strong>Préférences</strong> : activation du son, de la vibration, et choix du streamer affiché sur l'écran verrouillé / Dynamic Island.</li>
+      <li><strong>État de l'achat</strong> : un indicateur local confirmant que le déblocage des notifications a été acheté, vérifié auprès d'Apple via StoreKit (voir section 5).</li>
+    </ul>
+    <p>Ces données peuvent être partagées, uniquement sur votre propre appareil, avec l'extension widget de l'application via un « App Group » Apple — un mécanisme technique standard permettant à deux composants de la même application d'échanger des informations localement, sans jamais quitter votre appareil.</p>
+  </section>
+
+  <section>
+    <h2>4. Sources de données affichées dans l'application</h2>
+    <p>
+      Les informations affichées (liste des streamers, montants collectés, donation goals) sont
+      lues depuis des API publiques tierces liées au ZEvent :
+    </p>
+    <ul>
+      <li>l'API publique officielle du site zevent.fr ;</li>
+      <li>l'API publique du service communautaire de suivi des donation goals (InGDoc / evenmorestats.fr).</li>
+    </ul>
+    <p>
+      Ces requêtes ne contiennent aucune information vous concernant : elles servent uniquement
+      à récupérer des données publiques déjà accessibles à tout visiteur de ces sites.
+    </p>
+  </section>
+
+  <section>
+    <h2>5. Achats intégrés</h2>
+    <p>
+      L'application propose un achat unique (non-consommable) permettant de débloquer les
+      notifications et la Dynamic Island. Ce paiement est intégralement traité par
+      <strong>Apple via StoreKit</strong> : ZeventTracker n'a accès à aucune information
+      bancaire ou de paiement, celles-ci étant gérées exclusivement par votre identifiant
+      Apple et les serveurs d'Apple, conformément à la
+      <a href="https://www.apple.com/legal/privacy/fr-ww/" target="_blank" rel="noopener">politique de confidentialité d'Apple</a>.
+    </p>
+  </section>
+
+  <section>
+    <h2>6. Notifications</h2>
+    <p>
+      Les notifications utilisées par l'application sont exclusivement des
+      <strong>notifications locales</strong>, générées directement sur votre appareil lorsqu'un
+      palier de dons est atteint pour un streamer que vous suivez. Aucune notification push
+      distante n'est envoyée, et aucun serveur ne reçoit d'information à ce sujet.
+    </p>
+  </section>
+
+  <section>
+    <h2>7. Partage avec des tiers</h2>
+    <p>
+      ZeventTracker ne vend, ne loue et ne partage aucune donnée avec des tiers à des fins
+      commerciales ou publicitaires. Aucun kit d'analyse (analytics), aucun outil de suivi
+      publicitaire, et aucun SDK tiers de collecte de données n'est intégré à l'application.
+    </p>
+  </section>
+
+  <section>
+    <h2>8. Utilisation par des mineurs</h2>
+    <p>
+      L'application ne collecte aucune donnée, quel que soit l'âge de l'utilisateur. Elle ne
+      contient aucun contenu inapproprié et peut être utilisée par toute personne intéressée
+      par le suivi de l'événement.
+    </p>
+  </section>
+
+  <section>
+    <h2>9. Modifications de cette politique</h2>
+    <p>
+      Cette politique de confidentialité peut être mise à jour ponctuellement, notamment en cas
+      d'évolution des fonctionnalités de l'application. La date de dernière mise à jour est
+      indiquée en haut de cette page.
+    </p>
+  </section>
+
+  <section>
+    <h2>10. Contact</h2>
+    <p>
+      Pour toute question concernant cette politique de confidentialité, vous pouvez contacter
+      le développeur à l'adresse suivante :
+      <a href="mailto:contact@example.com">contact@example.com</a>
+    </p>
+    <p style="color: var(--muted); font-size: 0.85rem;">
+      (Remplace cette adresse par la tienne avant de publier cette page.)
+    </p>
+  </section>
+
+  <footer>
+    ZeventTracker — application non officielle de suivi du ZEvent.
+  </footer>
+
+</div>
+</body>
+</html>

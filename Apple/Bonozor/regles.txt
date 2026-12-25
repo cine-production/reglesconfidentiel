@@ -1,0 +1,39 @@
+Politique de confidentialité de Bonozor
+Dernière mise à jour : 25 décembre 2026
+
+Bonozor est un jeu édité par Adrien Vischer. Cette page explique ce que le jeu fait, et ne fait pas, avec tes informations.
+
+Données collectées
+Nous ne collectons aucune donnée personnelle dans le jeu. Il n'y a ni compte, ni publicité, ni outil de suivi ou de mesure d'audience.
+
+Progression
+Tes niveaux, tes pièces et tes réglages sont enregistrés uniquement sur ton appareil. Ils peuvent être inclus dans la sauvegarde de ton appareil gérée par Apple. Ils sont effacés si tu supprimes l'application.
+
+Photos
+Si tu choisis d'enregistrer l'image de ton géant, le jeu demande l'autorisation d'ajouter cette image à tes photos. Il ne lit jamais tes photos.
+
+Achats
+Les achats de pièces sont traités par Apple. Nous ne recevons ni ton nom, ni tes coordonnées bancaires. Apple nous fournit seulement des rapports de vente.
+
+Assistance
+Si tu nous écris, nous utilisons ton adresse e-mail uniquement pour te répondre, puis nous supprimons l'échange quand il n'est plus utile.
+
+Enfants
+Le jeu ne demande et ne collecte aucune information, quel que soit l'âge du joueur. Les achats peuvent être bloqués dans les réglages Temps d'écran de l'appareil.
+
+Tes droits
+Tu peux demander l'accès, la correction ou la suppression des messages que tu nous as envoyés. Tu peux aussi saisir la CNIL (cnil.fr).
+
+Contact
+contact@servicetiers.fr
+
+---
+
+Bonozor Privacy Policy (English)
+Last updated: December 25, 2026
+
+Bonozor is a game published by Adrien Vischer. We do not collect any personal data in the game: 
+no account, no ads, no tracking and no analytics. Your progress, coins and settings are stored only on your device, 
+may be part of the device backup managed by Apple, and are erased if you delete the app. If you choose to save your giant's picture, 
+the game asks for permission to add it to your photos; it never reads them. Purchases are handled by Apple; we never receive your name or payment details, 
+only sales reports. If you email us, we use your address only to reply. You can ask us to access, correct or delete your messages. Contact: contact@servicetiers.fr
